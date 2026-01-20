@@ -1,3 +1,4 @@
+# Basic Web Scraper
 A web application that scrapes the following url: http://www.popvortex.com/music/charts/top-rap-songs.php 
 and sends an email of all artists & songs that are sung by the specified artists given via the command line.
 
